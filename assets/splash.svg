@@ -4,39 +4,39 @@
      preserveAspectRatio="xMidYMid slice">
 
 <!-- Background rectangle with smooth colour transitions -->
-<rect id="bg" width="100%" height="100%" fill="#08280c">
-  <!-- #08280c → #1d315b -->
+<rect id="bg" width="100%" height="100%" fill="#633012">
+  <!-- #633012 → #204668 -->
   <animate attributeName="fill"
            begin="seg1del.begin"
            dur="1s"
-           values="#08280c;#1d315b"
+           values="#633012;#204668"
            keyTimes="0;1"
            calcMode="spline"
            keySplines="0.42 0 1 1"
            fill="freeze"/>
-  <!-- #1d315b → #790479 -->
+  <!-- #204668 → #5e490a -->
   <animate attributeName="fill"
            begin="seg2del.begin"
            dur="1s"
-           values="#1d315b;#790479"
+           values="#204668;#5e490a"
            keyTimes="0;1"
            calcMode="spline"
            keySplines="0.42 0 1 1"
            fill="freeze"/>
-  <!-- #790479 → #5f1017 -->
+  <!-- #5e490a → #5f6535 -->
   <animate attributeName="fill"
            begin="seg3del.begin"
            dur="1s"
-           values="#790479;#5f1017"
+           values="#5e490a;#5f6535"
            keyTimes="0;1"
            calcMode="spline"
            keySplines="0.42 0 1 1"
            fill="freeze"/>
-  <!-- #5f1017 → #08280c (wrap-around) -->
+  <!-- #5f6535 → #633012 (wrap-around) -->
   <animate attributeName="fill"
            begin="seg4del.begin"
            dur="1s"
-           values="#5f1017;#08280c"
+           values="#5f6535;#633012"
            keyTimes="0;1"
            calcMode="spline"
            keySplines="0.42 0 1 1"
@@ -56,11 +56,11 @@
     <set href="#seg1" attributeName="visibility" to="visible" begin="loop.begin"/>
 
     <text id="text1" font-family="system-ui" font-size="32" font-weight="bold"
-          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#b1f895">
+          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#d5ecd5">
       <textPath href="#p1">&#x263A; Hey I am Stephen</textPath>
       <animate attributeName="fill"
                begin="seg1del.begin" dur="1s"
-               values="#b1f895;#e380e6"
+               values="#d5ecd5;#c6d99f"
                keyTimes="0;1" calcMode="spline"
                keySplines="0.42 0 1 1" fill="remove"/>
     </text>
@@ -79,11 +79,11 @@
     <set attributeName="visibility" to="hidden" begin="seg2del.end+1s"/>
 
     <text id="text2" font-family="system-ui" font-size="32" font-weight="bold"
-          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#e380e6">
+          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#c6d99f">
       <textPath href="#p2">&#x2726; I do Full Stack JS</textPath>
       <animate attributeName="fill"
                begin="seg2del.begin" dur="1s"
-               values="#e380e6;#87bcc2"
+               values="#c6d99f;#b894c8"
                keyTimes="0;1" calcMode="spline"
                keySplines="0.42 0 1 1" fill="remove"/>
     </text>
@@ -102,11 +102,11 @@
     <set attributeName="visibility" to="hidden" begin="seg3del.end+1s"/>
 
     <text id="text3" font-family="system-ui" font-size="32" font-weight="bold"
-          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#87bcc2">
+          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#b894c8">
       <textPath href="#p3">&#x2665; Enjoy coding</textPath>
       <animate attributeName="fill"
                begin="seg3del.begin" dur="1s"
-               values="#87bcc2;#eaf8c3"
+               values="#b894c8;#b6fede"
                keyTimes="0;1" calcMode="spline"
                keySplines="0.42 0 1 1" fill="remove"/>
     </text>
@@ -125,11 +125,11 @@
     <set attributeName="visibility" to="hidden" begin="seg4del.end+1s"/>
 
     <text id="text4" font-family="system-ui" font-size="32" font-weight="bold"
-          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#eaf8c3">
+          text-anchor="middle" x="50%" y="50" dominant-baseline="middle" fill="#b6fede">
       <textPath href="#p4">&#x2605; Let us CONNECT</textPath>
       <animate attributeName="fill"
                begin="seg4del.begin" dur="1s"
-               values="#eaf8c3;#b1f895"
+               values="#b6fede;#d5ecd5"
                keyTimes="0;1" calcMode="spline"
                keySplines="0.42 0 1 1" fill="remove"/>
     </text>
